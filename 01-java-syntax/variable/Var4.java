@@ -6,6 +6,6 @@ public class Var4 {
         int a;
         int b;
 
-        int c,d;
+        int c,d; // 변수 선언 : 메모리에 저장 공간을 확보
     }
 }
