@@ -25,8 +25,8 @@ public class Var7 {
         int a = 100; // 정수 리터럴
         double b = 10.5; // 실수 리터럴
         boolean c = true; // 불리언(boolean) true, false 입력 가능
-        char d = 'A'; // 문자 하나 리터럴
-        String e = "Hello Java"; // 문자열 리터럴
+        char d = 'A'; // 문자 하나 리터럴. ''(작은 따옴표)를 사용해야함
+        String e = "Hello Java"; // 문자열 리터럴. ""(큰 따옴표)를 사용해야함
         // String만 첫글자 대문자 / 문자열, 문자열을 다루기 위한 특별한 타입
 
         System.out.println(a);
